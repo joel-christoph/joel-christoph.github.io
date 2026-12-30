@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://joelchristoph.org/sitemap.xml
+Sitemap: https://joelchristoph.org/mariko-furuya/sitemap.xml
